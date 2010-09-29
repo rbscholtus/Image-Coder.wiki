@@ -1,6 +1,8 @@
 Welcome to Image-Coder, an easy-to-use sandbox for programmatic pixel-based image manipulation!
 
-This project started in September 2010. The original purpose was studying dynamic binary re-compilation and the Javassist bytecode library, but once that was completed (that didn't take very long) I decided to extend the original proof-of-concept to a simple sandbox that helps students to play around with pixel-based image manipulation using Java code, and study graphics-related concepts. The main idea of Image Coder is that you write a snippet of Java code and apply it directly to an image.
+See the [[Examples]]
+
+The original purpose of this project was studying dynamic binary re-compilation and the Javassist bytecode library, but once that was completed (that didn't take very long) I decided to extend the original proof-of-concept to a simple sandbox that helps students to play around with pixel-based image manipulation using Java code, and study graphics-related concepts. The main idea of Image Coder is that you write a snippet of Java code and apply it directly to an image.
 
 The result, now it is usable for students, is pretty cool. Writing simple loops and using simple get and set functions, you can access and manipulate pixels. It is easy to implement simple effects such as blurring, flipping, grey-scaling, etc. With just a little bit more effort you can implement edge detection, red-eye reduction and more advanced functions as well.
 
