@@ -6,7 +6,7 @@ The result, now it is usable for students, is pretty cool. Writing simple loops 
 
 Image manipulation only requires the actual code to manipulate the image; no boilerplate code, initialization, loading, error handling, etc is required. The sandbox provides helper methods to get a pixel's components (R, G, B), image width and height, set a pixel's color, etc, etc. The functions have built-in bounds checking so you won't have to worry about crashing the program due to accessing pixels outside the image. The sandbox has a progress bar which you can program to fill up when the code is applied to an image.
 
-The coursework that included programmatic image manipulation isn't used anymore (ironically because it was too cumbersome to use), so I decided to "complete" the sandbox and release it as my first opensource project. Whenever I feel like it I intend to extend it with more features. The goal however remains to provide a sandbox for image manipulation using Java code.
+The coursework that included programmatic image manipulation isn't used anymore (ironically because it was too cumbersome to use), so the work on Image Coder is basically a hobby. After a few evenings of work, I decided to "complete" the sandbox and release it as my first opensource project. Whenever I feel like it I intend to extend it with more features. The goal however remains to provide a sandbox for image manipulation using Java code.
 
 If you want to contribute, feel free. If you have cool snippets of code to contribute, please do.
 
