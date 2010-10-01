@@ -40,4 +40,16 @@ for (int y = 0; y < height(); y++) {
         setRGB(x, y, makeRGB(diff, diff, diff));
     }
 }
+
+// reduce to 64 colors
+for (int y = 0; y < height(); y++) {
+    setProgress(y, height());
+    for (int x = 0; x < width(); x++) {
+		int r = ((red(x,y) + 32) / 64) * 64;
+		int g = ((green(x,y) + 32) / 64) * 64;
+		int b = ((blue(x,y) + 32) / 64) * 64;
+		int rgb = makeRGB(r,g,b);
+		setRGB(x,y,rgb);
+    }
+}
 ```
