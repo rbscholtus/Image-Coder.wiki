@@ -50,6 +50,18 @@ for (int y = 0; y < height(); y++) {
 		int b = ((blue(x,y) + 32) / 64) * 64;
 		int rgb = makeRGB(r,g,b);
 		setRGB(x,y,rgb);
-    }
+	}
+}
+
+// red-eye reduction (experimental)
+for (int y = 0; y < height(); y++) {
+	setProgress(y, height());
+	for (int x = 0; x < width(); x++) {
+		int val = 2*red(x,y) - green(x,y) - blue(x,y) - 128;
+		if (val>0) {
+			int newval = (green(x,y) +  blue(x,y)) / 2;
+			setRGB(x, y, makeRGB(newval, green(x,y), blue(x,y)));
+		}
+	}
 }
 ```
